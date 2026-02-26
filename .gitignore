@@ -1,0 +1,6 @@
+*.circ.bak
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
